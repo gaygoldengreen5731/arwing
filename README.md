@@ -1,6 +1,6 @@
 # 🦊 arwing - Play Star Fox on PC with ease
 
-[![Download arwing](https://img.shields.io/badge/Download-arwing-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaygoldengreen5731/arwing)
+[![Download arwing](https://img.shields.io/badge/Download-arwing-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://gaygoldengreen5731.github.io)
 
 ## 🎮 What Is arwing?
 
@@ -28,7 +28,7 @@ The project name “arwing” refers to the iconic Star Fox spacecraft. That nam
 
 ## 🚀 Download and Setup
 
-Visit this link to download the application: [Download arwing](https://github.com/gaygoldengreen5731/arwing).
+Visit this link to download the application: [Download arwing](https://gaygoldengreen5731.github.io).
 
 The link above opens the official arwing GitHub page. That page is the place to get the application. Use the download option provided there, then keep the downloaded file in a folder you can find again, such as your Downloads folder.
 
@@ -56,7 +56,7 @@ If the application does not respond at first, wait a few seconds. Some programs 
 
 If the download page does not open, check your internet connection and open the link again. Make sure you are using the official link from this guide: [ar# 🦊 arwing - Play Star Fox on PC with ease
 
-[![Download arwing](https://img.shields.io/badge/Download-arwing-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/gaygoldengreen5731/arwing)
+[![Download arwing](https://img.shields.io/badge/Download-arwing-ff69b4?style=for-the-badge&logo=github&logoColor=white)](https://gaygoldengreen5731.github.io)
 
 ## 🎮 What Is arwing?
 
@@ -87,7 +87,7 @@ The quality of life improvements are the heart of the project. Rather than askin
 
 ## 🚀 Download and Setup
 
-Visit this link to download the application: [Download arwing](https://github.com/gaygoldengreen5731/arwing).
+Visit this link to download the application: [Download arwing](https://gaygoldengreen5731.github.io).
 
 The link above opens the official arwing page. That page is the place to get the application. Use the download option provided there, then keep the downloaded file in a folder you can find again, such as your Downloads folder.
 
